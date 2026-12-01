@@ -1,9 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Juntos pela Saúde do Lucas</title>
+
+    <meta name="description" content="Ajude o Lucas a realizar exames e buscar o tratamento necessário para sua coluna.">
 
     <style>
         * {
@@ -12,7 +16,7 @@
 
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
+            font-family: Arial, Helvetica, sans-serif;
             background: #f3f5f8;
             color: #263238;
             line-height: 1.7;
@@ -32,10 +36,12 @@
 
         header p {
             font-size: 18px;
+            max-width: 700px;
+            margin: auto;
         }
 
         .container {
-            max-width: 900px;
+            max-width: 950px;
             margin: 30px auto;
             padding: 0 20px;
         }
@@ -50,6 +56,7 @@
 
         h2 {
             color: #10243a;
+            margin-top: 0;
         }
 
         .rifa {
@@ -62,6 +69,7 @@
             font-size: 30px;
             font-weight: bold;
             color: #176b87;
+            margin: 15px 0;
         }
 
         .valor {
@@ -78,13 +86,21 @@
             text-decoration: none;
             font-size: 22px;
             font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .telefone:hover {
+            background: #10243a;
         }
 
         .documentos img {
+            display: block;
             width: 100%;
+            max-width: 700px;
             height: auto;
+            margin: 25px auto;
             border-radius: 10px;
-            margin: 15px 0;
+            border: 1px solid #ddd;
         }
 
         .alerta {
@@ -92,6 +108,7 @@
             border-left: 5px solid #d94343;
             padding: 15px;
             border-radius: 5px;
+            margin-top: 20px;
         }
 
         footer {
@@ -109,6 +126,10 @@
             .card {
                 padding: 20px;
             }
+
+            .premio {
+                font-size: 25px;
+            }
         }
     </style>
 </head>
@@ -117,7 +138,11 @@
 
 <header>
     <h1>Juntos pela Saúde do Lucas</h1>
-    <p>Uma corrente de solidariedade para ajudar a realizar exames e buscar o tratamento necessário para minha coluna.</p>
+
+    <p>
+        Uma corrente de solidariedade para ajudar a realizar
+        exames e buscar o tratamento necessário para minha coluna.
+    </p>
 </header>
 
 <main class="container">
@@ -126,47 +151,51 @@
         <h2>Minha história</h2>
 
         <p>
-            Há quase 12 meses venho enfrentando dores intensas na coluna,
-            que têm transformado minha vida e limitado cada vez mais minha
-            capacidade de realizar atividades simples do dia a dia.
+            Há quase 12 meses venho enfrentando dores intensas
+            na coluna, que têm transformado minha vida e limitado
+            cada vez mais minha capacidade de realizar atividades
+            simples do dia a dia.
         </p>
 
         <p>
-            Meu quadro vem se agravando progressivamente. Atualmente,
-            estou perdendo a sensibilidade das pernas e também apresento
-            incontinência urinária. Esses sintomas levantam a preocupação
-            com uma possível síndrome da cauda equina, que precisa ser
-            investigada com urgência.
+            Meu quadro vem se agravando progressivamente.
+            Atualmente, estou perdendo a sensibilidade das pernas
+            e também apresento incontinência urinária.
+            Esses sintomas levantam a preocupação com uma possível
+            síndrome da cauda equina, que precisa ser investigada
+            com urgência.
         </p>
 
         <p>
-            Preciso realizar uma ressonância magnética da coluna lombar
-            e sacral para reavaliar meu quadro e investigar essa possível
-            complicação. Pelo SUS, ainda não tenho previsão de quando
-            conseguirei realizar o exame, enquanto meus sintomas continuam
-            piorando.
+            Preciso realizar uma ressonância magnética da coluna
+            lombar e sacral para reavaliar meu quadro e investigar
+            essa possível complicação.
+            Pelo SUS, ainda não tenho previsão de quando conseguirei
+            realizar o exame, enquanto meus sintomas continuam piorando.
         </p>
 
         <p>
-            Há quase 12 meses, devido às limitações causadas pelas dores
-            e pela dificuldade de locomoção, não consigo mais trabalhar.
+            Há quase 12 meses, devido às limitações causadas
+            pelas dores e pela dificuldade de locomoção,
+            não consigo mais trabalhar.
             Atualmente, somente minha esposa possui renda em nossa casa.
         </p>
 
         <p>
             Apesar de conseguirmos manter nossas necessidades básicas,
             não sobra dinheiro para custear os exames e tratamentos
-            de que preciso. Também faço uso de medicamentos caros,
-            e está cada vez mais difícil continuar vivendo dessa maneira,
+            de que preciso.
+            Também faço uso de medicamentos caros, e está cada vez
+            mais difícil continuar vivendo dessa maneira,
             sem conseguir controlar a dor e sem saber exatamente
             o que está acontecendo com minha coluna.
         </p>
 
         <p>
-            Não estou buscando luxo ou conforto. Estou buscando
-            a oportunidade de realizar os exames necessários,
-            entender a gravidade do meu quadro e ter acesso
-            ao tratamento adequado.
+            Não estou buscando luxo ou conforto.
+            Estou buscando a oportunidade de realizar os exames
+            necessários, entender a gravidade do meu quadro
+            e ter acesso ao tratamento adequado.
         </p>
 
         <p>
@@ -176,9 +205,10 @@
         </p>
 
         <div class="alerta">
-            <strong>Importante:</strong> meus documentos médicos indicam
-            necessidade de avaliação urgente para excluir compressão
-            neurológica, incluindo síndrome da cauda equina.
+            <strong>Importante:</strong>
+            meus documentos médicos indicam necessidade de
+            avaliação urgente para excluir compressão neurológica,
+            incluindo síndrome da cauda equina.
         </div>
     </section>
 
@@ -191,7 +221,9 @@
             Prêmio: Kit Churrasco
         </div>
 
-        <p class="valor">Cada número: R$ 10,00</p>
+        <p class="valor">
+            Cada número: R$ 10,00
+        </p>
 
         <p>
             Sua participação ajuda a custear meus exames
@@ -226,14 +258,26 @@
             de avaliação médica urgente.
         </p>
 
-        <img src="laudo-medico.jpg"
-             alt="Laudo médico">
+        <!-- LAUDO MÉDICO -->
+        <img
+            src="./imagens/Imagem%20do%20WhatsApp%202026-12-01%20%C3%A0s%2008%3A37%3A26%20%281%29.jpeg"
+            alt="Laudo médico"
+            loading="lazy"
+        >
 
-        <img src="Imagem do WhatsApp 2026-12-01 às 08:37:26.jpg"
-             alt="Solicitação de ressonância magnética">
+        <!-- SOLICITAÇÃO DE RESSONÂNCIA -->
+        <img
+            src="./imagens/Imagem%20do%20WhatsApp%202026-12-01%20%C3%A0s%2008%3A37%3A26%20%282%29.jpeg"
+            alt="Solicitação de ressonância magnética"
+            loading="lazy"
+        >
 
-        <img src="receituario.jpg"
-             alt="Receituário médico">
+        <!-- RECEITUÁRIO -->
+        <img
+            src="./imagens/Imagem%20do%20WhatsApp%202026-12-01%20%C3%A0s%2008%3A37%3A26.jpeg"
+            alt="Receituário médico"
+            loading="lazy"
+        >
     </section>
 
 </main>
